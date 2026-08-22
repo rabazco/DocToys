@@ -7,7 +7,6 @@ Related services and offerings with links from this website, including all other
 
 ## 3. Information We Collect and How We Use It
 Rabazco collects certain information from and about its users:
-Our app uses Vungle’s advertising and will send Personal Information to the ad service provider. You can opt-out of interest-based advertising at https://vungle.com/opt-out/
 We will not disclose personally identifiable information we collect from you to third parties without your permission except to the extent necessary including:
 To protect ourselves from liability.
 To use in marketing and advertising.

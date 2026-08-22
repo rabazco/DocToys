@@ -8,7 +8,7 @@ labels:
 body:
 - type: markdown
   attributes:
-    value: Please make sure to [search for existing issues](https://github.com/iomismo/DocToys/issues) before filing a new one!
+    value: Please make sure to [search for existing issues](https://github.com/rabazco/DocToys/issues) before filing a new one!
 - type: input
   attributes:
     label: Rabazco DocToys version

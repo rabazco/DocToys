@@ -6,7 +6,7 @@ labels:
 body:
 - type: markdown
   attributes:
-    value: Please make sure to [search for existing issues](https://github.com/iomismo/DocToys/issues) before filing a new one!
+    value: Please make sure to [search for existing issues](https://github.com/rabazco/DocToys/issues) before filing a new one!
 - id: version
   type: input
   attributes:
@@ -20,11 +20,11 @@ body:
   type: dropdown
   attributes:
     label: Installation method
-    description: How / Where was PowerToys installed from?
+    description: How / Where was DocToys installed from?
     multiple: true
     options:
       - GitHub
-      - PowerToys auto-update
+      - DocToys auto-update
       - Microsoft Store
       - WinGet
       - Chocolatey
