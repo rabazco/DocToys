@@ -11,7 +11,8 @@ DocToys is a set of utilities for generating rich text documents, manage PDF fil
 |              | Current utilities: |              |
 |--------------|--------------------|--------------|
 | [Text Editor](https://github.com/rabazco/DocToys/wiki/TextEditor-Overview) | [DocMaker](https://github.com/rabazco/DocToys/wiki/DocMaker-Overview) | [PDF Merge](https://github.com/rabazco/DocToys/wiki/PDFMerge-Overview) |
-| [PDF Split](https://github.com/rabazco/DocToys/wiki/PDFSplit-Overview)|
+| [PDF Split](https://github.com/rabazco/DocToys/wiki/PDFSplit-Overview)| PDF Rotate | Organize pages |
+| PDF Convert | Multilingual OCR
 
 ## Installing and running DocToys
 
